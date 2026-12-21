@@ -2,6 +2,12 @@
 layout: post
 title: Portfolio
 ---
+#### Instructional Design & eLearning Projects
+Articulate 360
+[Atomic Structure: An Interactive Chemistry Refresher](https://share.articulate.com/nlW-LnIhNzpNz7i4dAbRK)
+
+----
+
 #### Scientific Illustrations: Biomedical Engineering
 My first collaboration with the [TRUST lab at UT Southwestern](https://labs.utsouthwestern.edu/trust-lab) on a figure for their review of delivery vehicles for improved STING activation. You can read the full paper [here](https://www.frontiersin.org/articles/10.3389/fchbi.2024.1386220/full).
 
