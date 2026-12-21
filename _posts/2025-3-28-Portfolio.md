@@ -3,8 +3,8 @@ layout: post
 title: Portfolio
 ---
 #### Instructional Design & eLearning Projects
-Articulate 360
-[Atomic Structure: An Interactive Chemistry Refresher](https://share.articulate.com/nlW-LnIhNzpNz7i4dAbRK)
+Articulate 360:
+[Refresher: What is a mineral?](https://share.articulate.com/nlW-LnIhNzpNz7i4dAbRK)
 
 ----
 
